@@ -6,7 +6,7 @@ Control your **Levoit Smart Humidifiers** (`Classic 300S`, `Dual 200S`, `LV600S`
 
 ## Quick Links
 - **GitHub Repository:** [https://github.com/Wajo357/smartthings-vesync-bridge](https://github.com/Wajo357/smartthings-vesync-bridge)
-- **SmartThings Edge Channel Invite:** [Enroll in the Wajo357 Shared Edge Channel](https://smartthings.com/invite/admk951x32L0) (Install **VeSync Levoit Humidifier Local Bridge**)
+- **SmartThings Edge Channel Invite:** [Enroll in the Wajo357 Shared Edge Channel](https://smartthings.com/invite/WnllK5ZN382K/invite/WnllK5ZN382K) (Install **VeSync Levoit Humidifier Local Bridge**)
 - **Edge Driver Source Code:** [`edge-driver/`](https://github.com/Wajo357/smartthings-vesync-bridge/tree/main/edge-driver)
 - **Raspberry Pi Bridge Source Code:** [`bridge/`](https://github.com/Wajo357/smartthings-vesync-bridge/tree/main/bridge)
 - **License:** [MIT License](https://github.com/Wajo357/smartthings-vesync-bridge/blob/main/LICENSE)
@@ -41,7 +41,7 @@ chmod +x install.sh
 Enter your VeSync account email and password when prompted. *(Credentials are saved locally with `chmod 600` permissions and excluded from Git.)*
 
 ### 2. Install the SmartThings Edge Driver
-1. Open the [Wajo357 Shared Edge Channel](https://smartthings.com/invite/admk951x32L0), enroll your hub, and install **VeSync Levoit Humidifier Local Bridge**.
+1. Open the [Wajo357 Shared Edge Channel](https://smartthings.com/invite/WnllK5ZN382K/invite/WnllK5ZN382K), enroll your hub, and install **VeSync Levoit Humidifier Local Bridge**.
 2. In the SmartThings app, tap **+ → Add device → Scan for nearby devices**.
 3. Your Levoit humidifier will appear automatically with all controls and sensors.
 
