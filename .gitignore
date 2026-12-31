@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*_secrets.json
+custom-capabilities/
+.DS_Store

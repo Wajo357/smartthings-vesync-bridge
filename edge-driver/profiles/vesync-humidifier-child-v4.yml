@@ -1,0 +1,23 @@
+name: vesync-humidifier-child-v4
+components:
+  - id: main
+    capabilities:
+      - id: switch
+        version: 1
+      - id: relativeHumidityMeasurement
+        version: 1
+      - id: yellowdrum27443.humidifierMode
+        version: 1
+      - id: yellowdrum27443.mistLevel
+        version: 1
+      - id: yellowdrum27443.targetHumidity
+        version: 1
+      - id: yellowdrum27443.waterTank
+        version: 1
+      - id: refresh
+        version: 1
+    categories:
+      - name: Humidifier
+metadata:
+  vid: edd047d5-fb2a-38d1-8fad-9b2d2744baac
+  mnmn: SmartThingsCommunity

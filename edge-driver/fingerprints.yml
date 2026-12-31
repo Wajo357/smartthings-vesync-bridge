@@ -1,0 +1,6 @@
+lanManufacturer:
+  - id: "wajo357-vesync-bridge"
+    deviceLabel: "Levoit Humidifier"
+    manufacturer: "Wajo357"
+    model: "VeSync LAN Bridge"
+    deviceProfileName: vesync-humidifier-parent-v4

@@ -1,0 +1,50 @@
+name: vesync-humidifier-parent-v4
+components:
+  - id: main
+    capabilities:
+      - id: switch
+        version: 1
+      - id: relativeHumidityMeasurement
+        version: 1
+      - id: yellowdrum27443.humidifierMode
+        version: 1
+      - id: yellowdrum27443.mistLevel
+        version: 1
+      - id: yellowdrum27443.targetHumidity
+        version: 1
+      - id: yellowdrum27443.waterTank
+        version: 1
+      - id: refresh
+        version: 1
+    categories:
+      - name: Humidifier
+preferences:
+  - name: bridgeIpOverride
+    title: "Pi Bridge IP Override (Optional)"
+    description: "Leave blank for UDP auto-discovery, or enter Pi IP (e.g., 192.168.68.54)"
+    required: false
+    preferenceType: string
+    definition:
+      stringType: text
+      default: ""
+  - name: bridgePort
+    title: "Pi Bridge HTTP Port"
+    description: "Default is 5068"
+    required: true
+    preferenceType: integer
+    definition:
+      minimum: 1024
+      maximum: 65535
+      default: 5068
+  - name: pollInterval
+    title: "State Sync Interval (Seconds)"
+    description: "How often to sync state from Pi bridge (default 15s)"
+    required: true
+    preferenceType: integer
+    definition:
+      minimum: 5
+      maximum: 60
+      default: 15
+metadata:
+  vid: edd047d5-fb2a-38d1-8fad-9b2d2744baac
+  mnmn: SmartThingsCommunity

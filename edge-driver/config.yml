@@ -1,0 +1,5 @@
+name: 'VeSync Levoit Humidifier Local Bridge'
+packageKey: 'wajo357-vesync-bridge-v1'
+permissions:
+  lan: {}
+  discovery: {}
